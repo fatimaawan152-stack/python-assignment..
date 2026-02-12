@@ -1,0 +1,269 @@
+# Employee 1
+name = "Ali"
+basic_salary = 30000
+present = 24
+absent = 2
+
+total_days = present + absent
+deduction = (basic_salary / total_days) * absent
+final_salary = basic_salary - deduction
+
+if present >= 23:
+    status = "Good"
+else:
+    status = "Low"
+
+print(name, round(final_salary), status)
+
+
+# Employee 2
+name = "Sara"
+basic_salary = 28000
+present = 22
+absent = 4
+
+total_days = present + absent
+deduction = (basic_salary / total_days) * absent
+final_salary = basic_salary - deduction
+
+if present >= 23:
+    status = "Good"
+else:
+    status = "Low"
+
+print(name, round(final_salary), status)
+
+
+# Employee 3
+name = "Ahmed"
+basic_salary = 32000
+present = 25
+absent = 1
+
+total_days = present + absent
+deduction = (basic_salary / total_days) * absent
+final_salary = basic_salary - deduction
+
+if present >= 23:
+    status = "Good"
+else:
+    status = "Low"
+
+print(name, round(final_salary), status)
+
+
+# Employee 4
+name = "Fatima"
+basic_salary = 29000
+present = 23
+absent = 3
+
+total_days = present + absent
+deduction = (basic_salary / total_days) * absent
+final_salary = basic_salary - deduction
+
+if present >= 23:
+    status = "Good"
+else:
+    status = "Low"
+
+print(name, round(final_salary), status)
+
+
+# Employee 5
+name = "Usman"
+basic_salary = 31000
+present = 20
+absent = 6
+
+total_days = present + absent
+deduction = (basic_salary / total_days) * absent
+final_salary = basic_salary - deduction
+
+if present >= 23:
+    status = "Good"
+else:
+    status = "Low"
+
+print(name, round(final_salary), status)
+
+
+# Employee 6
+name = "Ayesha"
+basic_salary = 27000
+present = 26
+absent = 0
+
+total_days = present + absent
+deduction = (basic_salary / total_days) * absent
+final_salary = basic_salary - deduction
+
+if present >= 23:
+    status = "Good"
+else:
+    status = "Low"
+
+print(name, round(final_salary), status)
+
+
+# Employee 7
+name = "Bilal"
+basic_salary = 26000
+present = 21
+absent = 5
+
+total_days = present + absent
+deduction = (basic_salary / total_days) * absent
+final_salary = basic_salary - deduction
+
+if present >= 23:
+    status = "Good"
+else:
+    status = "Low"
+
+print(name, round(final_salary), status)
+
+
+# Employee 8
+name = "Hina"
+basic_salary = 30000
+present = 24
+absent = 2
+
+total_days = present + absent
+deduction = (basic_salary / total_days) * absent
+final_salary = basic_salary - deduction
+
+if present >= 23:
+    status = "Good"
+else:
+    status = "Low"
+
+print(name, round(final_salary), status)
+
+
+# Employee 9
+name = "Omar"
+basic_salary = 33000
+present = 25
+absent = 1
+
+total_days = present + absent
+deduction = (basic_salary / total_days) * absent
+final_salary = basic_salary - deduction
+
+if present >= 23:
+    status = "Good"
+else:
+    status = "Low"
+
+print(name, round(final_salary), status)
+
+
+# Employee 10
+name = "Zara"
+basic_salary = 28000
+present = 23
+absent = 3
+
+total_days = present + absent
+deduction = (basic_salary / total_days) * absent
+final_salary = basic_salary - deduction
+
+if present >= 23:
+    status = "Good"
+else:
+    status = "Low"
+
+print(name, round(final_salary), status)
+
+
+# Employee 11
+name = "Hamza"
+basic_salary = 29000
+present = 22
+absent = 4
+
+total_days = present + absent
+deduction = (basic_salary / total_days) * absent
+final_salary = basic_salary - deduction
+
+if present >= 23:
+    status = "Good"
+else:
+    status = "Low"
+
+print(name, round(final_salary), status)
+
+
+# Employee 12
+name = "Noor"
+basic_salary = 31000
+present = 24
+absent = 2
+
+total_days = present + absent
+deduction = (basic_salary / total_days) * absent
+final_salary = basic_salary - deduction
+
+if present >= 23:
+    status = "Good"
+else:
+    status = "Low"
+
+print(name, round(final_salary), status)
+
+
+# Employee 13
+name = "Saad"
+basic_salary = 27500
+present = 20
+absent = 6
+
+total_days = present + absent
+deduction = (basic_salary / total_days) * absent
+final_salary = basic_salary - deduction
+
+if present >= 23:
+    status = "Good"
+else:
+    status = "Low"
+
+print(name, round(final_salary), status)
+
+
+# Employee 14
+name = "Iqra"
+basic_salary = 28500
+present = 23
+absent = 3
+
+total_days = present + absent
+deduction = (basic_salary / total_days) * absent
+final_salary = basic_salary - deduction
+
+if present >= 23:
+    status = "Good"
+else:
+    status = "Low"
+
+print(name, round(final_salary), status)
+
+
+# Employee 15
+name = "Danish"
+basic_salary = 29500
+present = 25
+absent = 1
+
+total_days = present + absent
+deduction = (basic_salary / total_days) * absent
+final_salary = basic_salary - deduction
+
+if present >= 23:
+    status = "Good"
+else:
+    status = "Low"
+
+print(name, round(final_salary), status)
+
